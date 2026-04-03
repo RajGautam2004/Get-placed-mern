@@ -34,7 +34,7 @@ Ensure you have the following installed:
 
 1.  **Clone the Repository:**
     ```bash
-    git clone https://github.com/sadhvi1244/JobProtal01.git
+    
     cd JobProtal01
     ```
 
@@ -114,7 +114,7 @@ JobProtal01 is continuously evolving. Here are some of the planned features and 
 
 ## ⚖️ License Information
 
-**No License:** This means that by default, all rights are reserved by the copyright holder, `sadhvi1244`. You are not permitted to distribute, modify, or use this software for commercial purposes without explicit permission.
+**No License:** This means that by default, all rights are reserved by the copyright holder, `rajgautam2004`. You are not permitted to distribute, modify, or use this software for commercial purposes without explicit permission.
 
 **Copyright Notice:**
 Copyright (c) 2023 sadhvi1244. All rights reserved.
